@@ -1,0 +1,78 @@
+// themes.js — Day and Night visual themes
+
+export const THEMES = {
+    night: {
+        name: "night",
+        bg: {
+            sky: ["#0a0e1a", "#111827"],
+            ground: "#1a1f2e",
+            groundLine: "#2a3144",
+            groundDetail: "#1e2436",
+            stars: true,
+        },
+        accent: "#4fffb0",
+        scoreColor: "#4fffb0",
+        player: {
+            body: "#2563eb",
+            head: "#1d4ed8",
+            visor: "#4fffb0",
+            limbs: "#1e40af",
+            stripe: "#4fffb0",
+        },
+        obstacles: {
+            cactus: { body: "#16a34a", highlight: "#4ade80" },
+            wall:   { body: "#374151", lines: "#1f2937", top: "#ef4444" },
+            spike:  { body: "#dc2626", highlight: "#fca5a5" },
+            drone:  { body: "#374151", wings: "#4b5563", eye: "#4fffb0", glow: "#4fffb0", props: "#9ca3af" },
+        },
+        ui: {
+            overlay: "rgba(10,14,26,0.88)",
+            title: "#ffffff",
+            subtitle: "#94a3b8",
+            button: "#2563eb",
+            buttonHover: "#1d4ed8",
+            buttonText: "#ffffff",
+            scoreLabel: "#64748b",
+            panel: "rgba(15,20,35,0.95)",
+            border: "#1e293b",
+        },
+        groundDecor: "#1e2845",
+    },
+    day: {
+        name: "day",
+        bg: {
+            sky: ["#dbeafe", "#bfdbfe"],
+            ground: "#e2e8f0",
+            groundLine: "#94a3b8",
+            groundDetail: "#cbd5e1",
+            stars: false,
+        },
+        accent: "#2563eb",
+        scoreColor: "#0f172a",
+        player: {
+            body: "#f59e0b",
+            head: "#d97706",
+            visor: "#0ea5e9",
+            limbs: "#b45309",
+            stripe: "#fff",
+        },
+        obstacles: {
+            cactus: { body: "#15803d", highlight: "#22c55e" },
+            wall:   { body: "#64748b", lines: "#475569", top: "#ef4444" },
+            spike:  { body: "#b91c1c", highlight: "#fca5a5" },
+            drone:  { body: "#334155", wings: "#475569", eye: "#0ea5e9", glow: "#0ea5e9", props: "#94a3b8" },
+        },
+        ui: {
+            overlay: "rgba(240,245,255,0.92)",
+            title: "#0f172a",
+            subtitle: "#475569",
+            button: "#2563eb",
+            buttonHover: "#1d4ed8",
+            buttonText: "#ffffff",
+            scoreLabel: "#64748b",
+            panel: "rgba(241,245,249,0.97)",
+            border: "#e2e8f0",
+        },
+        groundDecor: "#cbd5e1",
+    },
+};

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RUNNER-X</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+
+  <!-- Username modal -->
+  <div id="username-modal" class="modal-backdrop">
+    <div class="modal-box">
+      <div class="modal-label">RUNNER-X</div>
+      <p class="modal-sub">Enter your pilot name to begin</p>
+      <input
+        id="username-input"
+        type="text"
+        maxlength="18"
+        placeholder="PILOT NAME"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="start-btn">LAUNCH</button>
+    </div>
+  </div>
+
+  <!-- Game canvas -->
+  <div id="game-wrapper">
+    <canvas id="game-canvas"></canvas>
+  </div>
+
+  <script type="module">
+    import { Game } from "/static/js/game.js";
+
+    const modal   = document.getElementById("username-modal");
+    const input   = document.getElementById("username-input");
+    const btn     = document.getElementById("start-btn");
+
+    let game = null;
+
+    function launch() {
+      const name = input.value.trim() || "PILOT";
+      modal.classList.add("hidden");
+      game = new Game("game-canvas");
+      game.username = name;
+    }
+
+    btn.addEventListener("click", launch);
+    input.addEventListener("keydown", e => { if (e.key === "Enter") launch(); });
+
+    // Auto-focus input
+    window.addEventListener("load", () => input.focus());
+  </script>
+</body>
+</html>
